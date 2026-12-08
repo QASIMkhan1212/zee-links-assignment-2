@@ -11,6 +11,30 @@ anywhere, not tied to one machine's local disk.
 
 See `architecture.md` for the full design breakdown.
 
+## Screenshots
+
+**Login / Register**
+
+![Login and register screen](docs/screenshots/login-register.png)
+
+**Dashboard (empty state)**
+
+![Empty dashboard](docs/screenshots/dashboard-empty.png)
+
+**Add a new asset**
+
+![New asset form](docs/screenshots/new-asset.png)
+
+![New asset form filled with ID, category and photo](docs/screenshots/new-asset-filled.png)
+
+**Dashboard with assets and search**
+
+![Dashboard with an asset card](docs/screenshots/dashboard.png)
+
+**Asset detail (edit / delete)**
+
+![Asset detail page](docs/screenshots/asset-detail.png)
+
 ## Tech Stack
 
 - Frontend: React.js (Vite) + Tailwind CSS (fonts bundled via Fontsource: Bricolage Grotesque, Geist, Geist Mono)
